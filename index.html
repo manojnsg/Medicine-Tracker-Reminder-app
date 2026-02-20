@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Medicine Tracker</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<header>
+<span class="menu-icon" onclick="toggleMenu()">☰</span>
+<h1>💊 Smart Medicine Tracker</h1>
+</header>
+
+<!-- SIDE MENU -->
+<div id="sideMenu" class="side-menu">
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('login')">Login</button>
+<button onclick="showPage('signup')">Signup</button>
+<button onclick="showPage('dashboard')">Dashboard</button>
+<button onclick="showPage('history')">History</button>
+<button onclick="showPage('profile')">Profile</button>
+<button onclick="logout()">Logout</button>
+</div>
+
+<!-- HOME -->
+<section id="home" class="page">
+<img src="https://cdn-icons-png.flaticon.com/512/2966/2966327.png" width="120">
+<h2>Stay Healthy 💙</h2>
+<p class="quote">“Taking medicine on time saves life.”</p>
+<button onclick="showPage('login')">Get Started</button>
+</section>
+
+<!-- LOGIN -->
+<section id="login" class="page">
+<h2>Login</h2>
+<input id="loginUser" placeholder="Username">
+<input id="loginPass" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+</section>
+
+<!-- SIGNUP -->
+<section id="signup" class="page">
+<h2>Signup</h2>
+<input id="signupUser" placeholder="Username">
+<input id="signupPass" type="password" placeholder="Password">
+<button onclick="signup()">Signup</button>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="page">
+<h2>Add Medicine</h2>
+<input id="medName" placeholder="Medicine Name">
+<input id="medDose" placeholder="Dosage">
+<input id="medTime" type="datetime-local">
+<button onclick="addMedicine()">Save & Set Reminder</button>
+</section>
+
+<!-- HISTORY -->
+<section id="history" class="page">
+<h2>Medicine Records</h2>
+<ul id="historyList"></ul>
+</section>
+
+<!-- PROFILE -->
+<section id="profile" class="page">
+<h2>Profile</h2>
+<input id="profileName" placeholder="Your Name">
+<button onclick="saveProfile()">Save</button>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
